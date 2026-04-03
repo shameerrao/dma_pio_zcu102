@@ -1,0 +1,12 @@
+*.log
+*.jou
+*.str
+*.wdb
+.Xil/
+*.cache/
+*.tmp/
+*.runs/
+*.sim/
+*.ip_user_files/
+hs_err_pid*
+.vdi
